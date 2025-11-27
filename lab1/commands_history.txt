@@ -1,0 +1,25 @@
+    1  mkdir lab1
+    2  ls
+    3  touch lab1
+    4  ls
+    5  touch file1
+    6  ls
+    7  clear
+    8  cd lab1
+    9  mkdir LabFiles
+   10  ls
+   11  cd doc1.txt
+   12  cd LabFiles
+   13  touch doc1.txt doc2.txt
+   14  ls
+   15  tree lab1
+   16  cd
+   17  tree lab1
+   18  cd whoami
+   19  whoami
+   20  pwd
+   21  man history
+   22  history | tail -n 5
+   23  history > lab1/commands_history.txt
+   24  cat Lab1
+   25  history > lab1/commands_history.txt

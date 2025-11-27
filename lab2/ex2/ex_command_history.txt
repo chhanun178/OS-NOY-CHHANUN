@@ -1,0 +1,120 @@
+    1  tree
+    2  cd lab2
+    3  cd
+    4  cd lab1
+    5  cd
+    6  mkdir lab2
+    7  tree
+    8  cd lab2
+    9  mkdir ex1
+   10  cd ex1
+   11  mkdir etc
+   12  cd etc
+   13  mkdir network
+   14  cd network
+   15  echo interfaces
+   16  cd etc
+   17  cd
+   18  tree
+   19  cd lab2
+   20  cd ex1
+   21  cd etc
+   22  cd network
+   23  cat interfaces
+   24  echo interfaces
+   25  cd
+   26  tree
+   27  cd lab2
+   28  cd ex1
+   29  cd etc
+   30  cd network
+   31  touch interface
+   32  cd
+   33  tree
+   34  cd lab2
+   35  cd ex1
+   36  cd etc
+   37  mkdir system
+   38  cd system
+   39  touch resolved.conf
+   40  touch systemd
+   41  touch systemd.conf
+   42  cd
+   43  tree
+   44  cd ex1
+   45  cd lab2
+   46  cd ex1
+   47  touch ex1_command_history.txt
+   48  mkdir home
+   49  cd home
+   50  mkdir lost+found
+   51  mkdir user
+   52  cd user
+   53  mkdir Documents
+   54  cd
+   55  tree
+   56  cd lab2
+   57  mkdir ex2
+   58  touch ex_command_history.txt
+   59  cd
+   60  tree
+   61  cd lab2
+   62  cd ex1
+   63  cd etc
+   64  rm -r etc/system
+   65  rm -r system
+   66  cd
+   67  tree
+   68  cd lab2
+   69  cd ex1
+   70  cd etc
+   71  mkdir systemd
+   72  cd systemd
+   73  touch resolved.conf
+   74  mkdir systemd
+   75  touch systemd.conf
+   76  mkdir user
+   77  touch user.conf
+   78  cd
+   79  tree
+   80  cd lab2
+   81  cd ex1
+   82  cd etc
+   83  mkdir udev
+   84  cd udev
+   85  mkdir rules.d
+   86  touch udev.conf
+   87  cd
+   88  tree
+   89  cd lab2
+   90  cd ex1
+   91  touch result1.txt
+   92  cd
+   93  tree
+   94  mkdir Desktop
+   95  cd Desktop
+   96  mkdir TPOS
+   97  cd
+   98  mkdir Document
+   99  cd Document
+  100  mkdir TP01
+  101  cd TP01
+  102  touch file.txt
+  103  cd
+  104  tree
+  105  ចដ
+  106  cd
+  107  # cd /root/Desktop/TPOS
+  108  # cd /noy-chhanun/Desktop/TPOS
+  109  # cd /home/gic-noy-chhanun/Desktop/TPOS
+  110  /home/gic-noy-chhanun/Desktop/TPOS
+  111  /home/gic-noy-chhanun/Desktop/TPOS#
+  112  cd /home/gic-noy-chhanun/Desktop/TPOS
+  113  echo "I am Chhanun" > Document/TP01/file.txt
+  114  cd
+  115  echo "I am Chhanun" > Document/TP01/file.txt
+  116  tree
+  117  cd Desktop
+  118  cat ../Document/TP01/file.txt
+  119  cd
+  120  history > lab2/ex2/ex_command_history.txt
